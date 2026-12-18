@@ -1,0 +1,11 @@
+{
+  "market": "standard",
+  "season_id": 1601,
+  "source_url": "https://etor-zero.981001.xyz/etor-api/api/prices-snapshot/1601?format=protobuf",
+  "api_item_count": 1530,
+  "output_item_count": 1531,
+  "positive_price_count": 1531,
+  "missing_dictionary_count": 0,
+  "blank_name_count": 0,
+  "blank_type_count": 0
+}

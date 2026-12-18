@@ -1,0 +1,11 @@
+{
+  "market": "hardcore",
+  "season_id": 1631,
+  "source_url": "https://etor-zero.981001.xyz/etor-api/api/prices-snapshot/1631?format=protobuf",
+  "api_item_count": 1526,
+  "output_item_count": 1527,
+  "positive_price_count": 1527,
+  "missing_dictionary_count": 0,
+  "blank_name_count": 0,
+  "blank_type_count": 0
+}
