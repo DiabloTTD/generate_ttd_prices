@@ -1,0 +1,45 @@
+name: Update ETOR TTD prices
+
+'on':
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ttd-etor-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify converter and catalog
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Fetch standard and hardcore snapshots
+        if: github.event_name == 'schedule'
+        run: python3 tools/generate_ttd_prices.py
+
+      - name: Manual refresh of names and both markets
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 tools/generate_ttd_prices.py --refresh-names
+
+      - name: Commit and push only changed files
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tools/item_names_ko.json tools/item_names_state.json tools/generated/
+          if git diff --cached --quiet; then
+            echo "No price or item dictionary changes."
+            exit 0
+          fi
+          git commit -m "chore: update ETOR prices and Korean item catalog"
+          git push
