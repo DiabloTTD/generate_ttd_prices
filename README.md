@@ -1,6 +1,6 @@
 # TTD Auto Price V2
 
-ETOR 시세를 참고하여 price 생성합니다
+
 
 ## 시세 데이터
 
