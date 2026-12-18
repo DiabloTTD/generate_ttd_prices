@@ -1,8 +1,7 @@
-# TTD ETOR Prices v2 — 시세 및 한글 아이템 사전 자동 동기화
+# TTD Auto Price v2 — 시세 및 한글 아이템 사전 자동 동기화
 
-ETOR의 정규 시즌(Standard/Regular) 및 하드코어 시즌(Hardcore) 전체 시세 스냅샷을 TTD 호환 JSON으로 생성하는 독립적인 프로젝트입니다.
+ETOR의 정규 시즌(Standard/Regular) 및 하드코어 시즌(Hardcore) 
 
-> 정규 시즌은 영구 서버가 아닌 현재 시즌 일반 난이도 서버입니다. API 사용 및 수집 데이터 재배포 허용 여부는 ETOR 운영자에게 확인한 뒤 공개 저장소로 운영하세요. 인증이 없는 API라는 사실만으로 재배포가 허용되는 것은 아닙니다.
 
 ## 결과 구조
 
